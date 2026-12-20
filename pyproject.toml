@@ -1,0 +1,20 @@
+[project]
+name = "daily-python-llm-practice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "openai>=3.66.0",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=6.3.0",
+    "xgboost>=3.4.1",
+]
+
+[project.scripts]
+daily-python-llm-practice = "daily_python_llm_practice:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
